@@ -61,11 +61,11 @@ docker build -t rain-shine-app .
 
 The tool requires an OpenWeather API key. You can provide this by:
 
-### Option 1: Create a `secrets.properties` file
+### Option 1: Create a `secrets.properties` file (more secure)
 
     OPENWEATHER_API_KEY=your_key
 
-### Option 2: Set an environment variable
+### Option 2: Set an environment variable (less secure)
 
 ``` bash
 export OPENWEATHER_API_KEY=your_key

@@ -40,8 +40,8 @@ Or manually:
 4. RUN INSTRUCTIONS
 -------------------
 The tool requires an OpenWeather API Key. You can provide this by:
-- Creating a 'secrets.properties' file: OPENWEATHER_API_KEY=your_key
-- OR setting an environment variable: export OPENWEATHER_API_KEY=your_key
+- Creating a 'secrets.properties' file: OPENWEATHER_API_KEY=your_key (more secure)
+- OR setting an environment variable: export OPENWEATHER_API_KEY=your_key (less secure)
 
 --- OPTION A: Using Docker (Recommended) ---
 Use the provided run script which handles secret mounting and env pass-through:
