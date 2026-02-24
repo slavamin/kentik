@@ -34,6 +34,8 @@ or manually
 
 docker build -t rain-shine-app .
 
+---
+
 ## 4. RUN INSTRUCTIONS
 The tool requires an OpenWeather API Key. You can provide this by:
 
@@ -57,7 +59,9 @@ Run the shell script (executes the source file directly):
 
 java --enable-preview --source 21 RainOrShine.java rain
 
-### 5. ARGUMENTS
+---
+
+## 5. ARGUMENTS
 <rain|shine>: Required. 'rain' checks precip. %, 'shine' checks UV Index.
 
 [lat] [lon]: Optional. If omitted, the tool attempts to detect your location based on your IP address.
