@@ -10,7 +10,7 @@ A command-line utility designed to provide quick weather insights (Rain probabil
  - Automatic location detection via IP-API if coordinates aren't provided.
  - Robust error handling with exponential backoff retries for network calls.
  - Dual-source secret management (supports mounted property files or env vars).
- - Modern Java 21 implementation using unnamed classes for script-like brevity.
+ - Modern Java 25 implementation using unnamed classes for script-like brevity.
 
 
 2. PREREQUISITES
@@ -18,7 +18,7 @@ A command-line utility designed to provide quick weather insights (Rain probabil
 To run this tool, you need ONE of the following:
 
 A. Local Java Environment:
-   - Java SDK or JRE 21 or higher.
+   - Java SDK or JRE 25 or higher.
    - Note: Since this uses Preview features, the --enable-preview flag is required.
 
 B. Docker Environment:
@@ -31,7 +31,7 @@ If you are using Docker, you must build the image first. Ensure the
 RainOrShine.java file and Dockerfile are in the same directory.
 
 Run the build script:
-    ./build.sh
+    ./build-container.sh
 
 Or manually:
     docker build -t rain-shine-app .
@@ -56,7 +56,7 @@ Run the shell script (executes the source file directly):
     ./run.sh <rain|shine> [lat] [lon]
 
 Alternatively, manual execution:
-    java --enable-preview --source 21 RainOrShine.java rain
+    java --enable-preview --source 25 RainOrShine.java rain
 
 
 5. ARGUMENTS

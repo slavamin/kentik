@@ -16,7 +16,7 @@ It features:
     calls.
 -   Dual-source secret management (supports mounted property files or
     env vars).
--   Modern Java 21 implementation using unnamed classes for script-like
+-   Modern Java 25 implementation using unnamed classes for script-like
     brevity.
 
 ------------------------------------------------------------------------
@@ -27,7 +27,7 @@ To run this tool, you need **ONE** of the following:
 
 ### A. Local Java Environment
 
--   Java SDK or JRE 21 or higher\
+-   Java SDK or JRE 25 or higher
 -   **Note:** Since this uses preview features, the `--enable-preview`
     flag is required.
 
@@ -39,14 +39,14 @@ To run this tool, you need **ONE** of the following:
 
 ## 3. BUILD INSTRUCTIONS (DOCKER)
 
-If you are using Docker, you must build the image first.\
+If you are using Docker, you must build the image first.
 Ensure the `RainOrShine.java` file and `Dockerfile` are in the same
 directory.
 
 ### Run the build script:
 
 ``` bash
-./build.sh
+./build-container.sh
 ```
 
 ### Or build manually:
@@ -103,7 +103,11 @@ environment variable pass-through:
 Run the source file directly:
 
 ``` bash
-java --enable-preview --source 21 RainOrShine.java rain
+java --enable-preview --source 25 RainOrShine.java rain
+
+or
+
+run.sh
 ```
 
 ------------------------------------------------------------------------
@@ -112,12 +116,12 @@ java --enable-preview --source 21 RainOrShine.java rain
 
     <rain|shine>
 
-Required.\
-- `rain` → checks precipitation probability\
+Required.
+- `rain` → checks precipitation probability
 - `shine` → checks UV Index
 
     [lat] [lon]
 
-Optional.\
+Optional.
 If omitted, the tool attempts to detect your location based on your IP
 address.
